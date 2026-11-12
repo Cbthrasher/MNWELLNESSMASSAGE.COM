@@ -469,6 +469,30 @@ h1, h2, h3, h4 {
   color: var(--color-text);
 }
 
+.addon-note + .addon-note {
+  margin-top: 12px;
+}
+
+.promo-highlight {
+  background: linear-gradient(135deg, #fff8e1, #fff3cd);
+  border: 2px solid #f0c040;
+  font-size: 1.1rem;
+  padding: 20px 24px;
+}
+
+.price-strike {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 1.15rem;
+}
+
+.price-free {
+  color: #d32f2f;
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
 /* Promo / Gift Certificates */
 .promo {
   padding: 80px 0;
