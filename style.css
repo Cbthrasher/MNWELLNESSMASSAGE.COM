@@ -339,37 +339,57 @@ h1, h2, h3, h4 {
   line-height: 1.7;
 }
 
-/* Award */
-.award {
+/* Reviews */
+.reviews {
   padding: 80px 0;
   background: var(--color-white);
 }
 
-.award-content {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: center;
+.reviews h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: var(--color-primary);
+  margin-bottom: 40px;
 }
 
-.award-text h2 {
-  font-size: 2rem;
-  color: var(--color-primary);
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.review-card {
+  background: var(--color-bg);
+  padding: 32px 24px;
+  border-radius: 12px;
+  border: 1px solid rgba(52, 179, 106, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.review-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.review-stars {
+  color: #f5b731;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+
+.review-text {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  line-height: 1.7;
+  font-style: italic;
   margin-bottom: 16px;
 }
 
-.award-text p {
-  font-size: 1.05rem;
-  color: var(--color-text-light);
-  line-height: 1.8;
-}
-
-.award-image img {
-  width: 100%;
-  max-width: 450px;
-  height: auto;
-  border-radius: 12px;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+.review-author {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-primary-dark);
 }
 
 /* Services */
@@ -780,14 +800,8 @@ h1, h2, h3, h4 {
     gap: 20px;
   }
 
-  .award-content {
+  .reviews-grid {
     grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .award-image img {
-    max-width: 350px;
-    margin: 0 auto;
   }
 
   .services-grid {
